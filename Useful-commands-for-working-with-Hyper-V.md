@@ -1,0 +1,1 @@
+`dir WSMan:\localhost\listener\*\Port` -> returns the port that the wsman service is exposed on
